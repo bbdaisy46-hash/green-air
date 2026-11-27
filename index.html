@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="GREEN AIR 手機購票與共享行李箱預約原型">
+  <title>GREEN AIR · 共享行李箱</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="cloud.js"></script>
+  <script defer src="qr.js"></script>
+  <script defer src="cloud-booking.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="pickers.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="site-inner">
+      <a class="wordmark" href="#flights" aria-label="GREEN AIR 購票">
+        <img src="assets/green-air-mark.svg" width="176" height="27" alt="">
+      </a>
+      <nav class="site-nav" aria-label="主要導覽"><a class="trip-link" href="#trips"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M4 12h16"/></svg>我的行程</a><a class="account-link" href="#account">登入</a></nav>
+    </div>
+  </header>
+  <main class="main" id="main" tabindex="-1"><p>正在載入 GREEN AIR…</p></main>
+  <dialog id="booking-picker" class="booking-picker" aria-labelledby="booking-picker-title"></dialog>
+  <footer class="site-footer"><span>GREEN AIR</span><span>模擬購票 · 網站記錄測試操作與模擬訂單</span></footer>
+  <noscript>請開啟 JavaScript 以使用此原型。</noscript>
+</body>
+</html>
